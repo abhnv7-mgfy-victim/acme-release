@@ -1,0 +1,10 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base = main
+merge_protections:
+  - name: Review by a second person
+    if:
+      - base = main
+    success_conditions:
+      - "#approved-reviews-by >= 1"
